@@ -4,5 +4,9 @@
   "description": "Appium + WebdriverIO end-to-end tests for the Arete Android app",
   "private": true,
   "type": "module",
-  "scripts": {}
+  "scripts": {},
+  "devDependencies": {
+    "appium": "^4.0.2",
+    "appium-uiautomator2-driver": "^10.4.1"
+  }
 }
