@@ -1,0 +1,17 @@
+# Dependencies (re-created by "npm install", hundreds of MB)
+node_modules/
+
+# App binaries (download from expo.dev, don't commit)
+apps/
+*.apk
+
+# Personal learning notes
+docs/
+
+# Test output and logs
+logs/
+*.log
+reports/
+
+# Local secrets / machine-specific settings
+.env

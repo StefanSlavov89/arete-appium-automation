@@ -1,0 +1,8 @@
+{
+  "name": "arete-appium-automation",
+  "version": "1.0.0",
+  "description": "Appium + WebdriverIO end-to-end tests for the Arete Android app",
+  "private": true,
+  "type": "module",
+  "scripts": {}
+}
