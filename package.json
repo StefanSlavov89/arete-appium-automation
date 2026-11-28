@@ -4,7 +4,10 @@
   "description": "Appium + WebdriverIO end-to-end tests for the Arete Android app",
   "private": true,
   "type": "module",
-  "scripts": {},
+  "scripts": {
+  "test": "wdio run wdio.conf.ts",
+  "typecheck": "tsc"
+},
   "devDependencies": {
     "@types/mocha": "^10.0.10",
     "@types/node": "^26.6.11",
