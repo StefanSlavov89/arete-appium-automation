@@ -36,4 +36,9 @@ export const config: WebdriverIO.Config = {
     ui: 'bdd',
     timeout: 120_000, // the first run installs the APK, so allow up to 2 minutes per test
   },
+  before: async () => {
+    // React Native exposes testID as a resource-id without the package prefix,
+    // so don't let UiAutomator2 prepend "com.stefanslavov.arete:id/" to id selectors
+    await driver.updateSettings({ disableIdLocatorAutocompletion: true });
+  },
 };
